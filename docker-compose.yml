@@ -1,0 +1,14 @@
+name: game_of_life_test
+services:
+  backend:
+    # image: 'krzysiek141/game_of_life:1.0.0'
+    build: ../backend
+    ports:
+      - "5000:4000"
+    depends_on:
+      - frontend
+  frontend:
+    # image: 'krzysiek141/game_of_life_test_frontend:1.0.0'
+    build: ./
+    ports:
+      - "8080:8080"
